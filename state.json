@@ -63,12 +63,20 @@
       "source": "Cookie",
       "streak": 133,
       "total": 1097
+    },
+    {
+      "at": "05:30:43",
+      "date": "2026-11-30",
+      "signed": true,
+      "source": "Cookie",
+      "streak": 134,
+      "total": 1098
     }
   ],
-  "last_ok": "2026-11-29",
-  "last_run_date": "2026-11-29",
-  "last_run_ts": 1795959453,
-  "notified_today": "2026-11-29",
-  "streak": 133,
-  "total": 1097
+  "last_ok": "2026-11-30",
+  "last_run_date": "2026-11-30",
+  "last_run_ts": 1795987843,
+  "notified_today": "2026-11-30",
+  "streak": 134,
+  "total": 1098
 }
