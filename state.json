@@ -145,7 +145,7 @@
       "total": 1107
     },
     {
-      "at": "12:50:15",
+      "at": "14:42:05",
       "date": "2026-12-10",
       "signed": true,
       "source": "Cookie",
@@ -155,7 +155,7 @@
   ],
   "last_ok": "2026-12-10",
   "last_run_date": "2026-12-10",
-  "last_run_ts": 1796878215,
+  "last_run_ts": 1796884925,
   "notified_today": "2026-12-10",
   "streak": 144,
   "total": 1108
